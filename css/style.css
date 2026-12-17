@@ -429,6 +429,14 @@ a{ color:inherit; }
   letter-spacing:-.03em;
   line-height:1.15;
 }
+.project-meta{
+  margin:-8px 0 18px;
+  font-family: var(--font-mono);
+  font-size:12px;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color: var(--gray-500);
+}
 .project-sum{
   margin:0 0 24px;
   color: var(--gray-700);
